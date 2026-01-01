@@ -2,5 +2,3 @@ token:
   expiration-time: 86400000
   secret : my-very-long-secret-key-1234567890123456-from-git
 
-gateway:
-  ip: 192.168.0.8 #테스트하기 위해 등록
