@@ -5,5 +5,5 @@ token:
 gateway:
   ip: 192.168.0.8 #테스트하기 위해 등록
 
-greeting:
-  message: Welcome to the Simple E-Commerce. (config service)
+# greeting:
+#   message: Welcome to the Simple E-Commerce. (config service)
