@@ -1,0 +1,9 @@
+token:
+  expiration-time: 86400000
+  secret : changed-my-very-long-secret-key-1234567890123456-from-from-repo-ecommerce
+
+gateway:
+  ip: 192.168.0.8 #테스트하기 위해 등록
+
+# greeting:
+#   message: Welcome to the Simple E-Commerce. (config service)
